@@ -449,7 +449,7 @@ public class VoiceDialerActivity extends Activity {
                 if (false) Log.d(TAG, "HEADSET STATE -> " + state);
 
                 if (state == BluetoothProfile.STATE_CONNECTED) {
-                    if (device == null) {
+                    if (device == null || mBluetoothHeadset == null) {
                         return;
                     }
                     mBluetoothDevice = device;
